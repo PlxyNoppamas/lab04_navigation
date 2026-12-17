@@ -34,7 +34,7 @@ class _DetailScreenState extends State<DetailScreen> {
   Widget build(BuildContext context) {
     final t = widget.task;
     return Scaffold(
-      appBar: AppBar(title: Text('${t.title} · [ID]')),
+      appBar: AppBar(title: Text('${t.title} · 67113084')),
       body: Center(
         child: FilledButton(
           onPressed: _done,

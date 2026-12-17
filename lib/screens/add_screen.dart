@@ -6,7 +6,7 @@ class AddScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: const Text('Add · [ID]')),
+        appBar: AppBar(title: const Text('Add · 67113084')),
         body: TextField(
           onSubmitted: (text) {
             final t = text.trim();
